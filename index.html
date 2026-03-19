@@ -1,0 +1,952 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Numbers &amp; Words | Private Tuition | 11+ 13+ English &amp; Maths | North West London</title>
+  <meta name="description" content="Expert one-to-one tutoring for 11+ and 13+ English &amp; Maths in North West London. Oxford and Bristol educated. Enhanced DBS checked. Book with Nigel Singh today.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!--
+  ============================================================
+  IMAGE ASSIGNMENTS — swap src paths below if any are wrong:
+  ============================================================
+  Hero (Nigel at outdoor garden table):
+    images/750312_d4f2f9c80e6d43d79bb296d203e1320a~mv2_d_4608_3072_s_4_2.avif
+
+  Mathematics (fractions diagram):
+    images/750312_13828437d5c3496886d380a5acf0f93a~mv2_d_4608_3072_s_4_2.avif
+
+  English (child writing):
+    images/750312_1c49e4121991454abdde1e5b8fb641d0~mv2.avif
+
+  Reasoning (hand with pencil):
+    images/750312_3ade4bfbc9c74e44be1c6a725a9288c3~mv2.avif
+
+  Drama (children / workshop):
+    images/750312_d14ebce31ca743fab70efa694ccae73e~mv2.avif
+
+  Experience (Nigel portrait):
+    images/434ae2bb64be4e25928b05b91ad818fc.avif
+
+  Location (Nigel at indoor desk):
+    images/750312_9cc8b5e608e149f28cee944f13494373~mv2_d_4608_3072_s_4_2.avif
+
+  Profile headshot (small):
+    images/singster profile jacket.avif
+  ============================================================
+  -->
+
+  <style>
+    /* ========================
+       TOKENS
+    ======================== */
+    :root {
+      --gold:      #b09060;
+      --gold-dark: #8a7040;
+      --navy:      #1a2e5a;
+      --amber:     #c96a18;
+      --cream:     #faf7f2;
+      --cream2:    #f0ebe2;
+      --text:      #2c2c2c;
+      --muted:     #666;
+      --border:    rgba(176,144,96,0.2);
+    }
+
+    /* ========================
+       RESET & BASE
+    ======================== */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      color: var(--text);
+      line-height: 1.7;
+      background: #fff;
+    }
+
+    img { display: block; max-width: 100%; }
+    a   { color: inherit; }
+
+    /* ========================
+       BUTTONS
+    ======================== */
+    .btn-gold {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--gold); color: #fff;
+      padding: 0.85rem 2rem; border-radius: 3px;
+      text-decoration: none; font-weight: 600; font-size: 0.875rem; letter-spacing: 0.03em;
+      transition: background 0.2s, transform 0.15s;
+    }
+    .btn-gold:hover { background: var(--gold-dark); transform: translateY(-1px); }
+
+    .btn-navy {
+      display: inline-flex; align-items: center; justify-content: center;
+      background: var(--navy); color: #fff;
+      padding: 0.85rem 2rem; border-radius: 3px;
+      text-decoration: none; font-weight: 600; font-size: 0.875rem; letter-spacing: 0.03em;
+      transition: background 0.2s;
+    }
+    .btn-navy:hover { background: var(--gold); }
+
+    .btn-ghost-white {
+      display: inline-flex; align-items: center; justify-content: center;
+      border: 1.5px solid rgba(255,255,255,0.55); color: #fff;
+      padding: 0.85rem 2rem; border-radius: 3px;
+      text-decoration: none; font-weight: 500; font-size: 0.875rem;
+      transition: border-color 0.2s, background 0.2s;
+    }
+    .btn-ghost-white:hover { border-color: #fff; background: rgba(255,255,255,0.1); }
+
+    /* ========================
+       SHARED LABELS & TITLES
+    ======================== */
+    .label {
+      display: inline-block;
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
+      color: var(--gold); margin-bottom: 0.5rem;
+    }
+
+    .h2 {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(1.75rem, 3.5vw, 2.75rem);
+      color: var(--navy); line-height: 1.2; margin-bottom: 1rem;
+    }
+
+    .accent { color: var(--amber); }
+
+    /* ========================
+       NAVIGATION
+    ======================== */
+    .site-nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+      height: 64px;
+      background: rgba(255,255,255,0.97);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border-bottom: 1px solid var(--border);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 0 2rem;
+      transition: box-shadow 0.3s;
+    }
+    .site-nav.scrolled { box-shadow: 0 2px 24px rgba(0,0,0,0.07); }
+
+    .nav-brand {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.05rem; font-weight: 600; color: var(--gold);
+      text-decoration: none; white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex; align-items: center; gap: 1.75rem; list-style: none;
+    }
+    .nav-links a {
+      color: var(--navy); text-decoration: none;
+      font-size: 0.85rem; font-weight: 500; letter-spacing: 0.02em;
+      white-space: nowrap; transition: color 0.2s;
+    }
+    .nav-links a:hover { color: var(--gold); }
+
+    .nav-contact {
+      display: flex; align-items: center; gap: 1.25rem;
+      font-size: 0.8rem; white-space: nowrap;
+    }
+    .nav-contact a { color: var(--muted); text-decoration: none; transition: color 0.2s; }
+    .nav-contact a:hover { color: var(--gold); }
+    .nav-contact .nav-phone { font-weight: 600; color: var(--navy); }
+
+    /* Hamburger */
+    .hamburger {
+      display: none; flex-direction: column; justify-content: center;
+      gap: 5px; width: 32px; height: 40px;
+      background: none; border: none; cursor: pointer; padding: 4px;
+    }
+    .hamburger span {
+      display: block; height: 2px; background: var(--navy);
+      border-radius: 2px; transition: all 0.3s ease;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile drawer */
+    .mobile-drawer {
+      position: fixed; top: 64px; left: 0; right: 0;
+      background: #fff; border-bottom: 1px solid var(--border);
+      padding: 1rem 1.5rem 1.75rem;
+      z-index: 999;
+      transform: translateY(-6px); opacity: 0; visibility: hidden;
+      transition: all 0.25s ease; pointer-events: none;
+    }
+    .mobile-drawer.open {
+      transform: translateY(0); opacity: 1; visibility: visible; pointer-events: auto;
+    }
+    .mobile-drawer a {
+      display: block; padding: 0.7rem 0;
+      color: var(--navy); text-decoration: none;
+      font-size: 1rem; font-weight: 500;
+      border-bottom: 1px solid rgba(176,144,96,0.1);
+      transition: color 0.2s;
+    }
+    .mobile-drawer a:hover { color: var(--gold); }
+    .drawer-contact {
+      margin-top: 1rem; display: flex; flex-direction: column; gap: 0.35rem;
+    }
+    .drawer-contact a {
+      font-size: 0.875rem !important; font-weight: 400 !important;
+      color: var(--muted) !important; border: none !important; padding: 0 !important;
+    }
+
+    /* ========================
+       HERO
+    ======================== */
+    .hero {
+      position: relative;
+      height: 100svh; min-height: 580px; max-height: 820px;
+      overflow: hidden;
+      display: flex; align-items: flex-end;
+    }
+    .hero-img {
+      position: absolute; inset: 0;
+      width: 100%; height: 100%;
+      object-fit: cover; object-position: center 30%;
+    }
+    .hero-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(
+        to top,
+        rgba(10,20,45,0.85) 0%,
+        rgba(10,20,45,0.42) 45%,
+        rgba(10,20,45,0.08) 100%
+      );
+    }
+    .hero-content {
+      position: relative; z-index: 2;
+      padding: 3rem clamp(1.5rem, 5vw, 5rem) 5rem;
+      color: #fff; max-width: 720px;
+    }
+    .hero-eyebrow {
+      display: inline-block;
+      background: var(--gold); color: #fff;
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase;
+      padding: 0.3rem 0.85rem; border-radius: 2px; margin-bottom: 1.25rem;
+    }
+    .hero-title {
+      font-family: 'Playfair Display', serif;
+      font-size: clamp(2.25rem, 6vw, 4.5rem);
+      line-height: 1.1; margin-bottom: 0.75rem; font-weight: 600;
+    }
+    .hero-subtitle {
+      font-size: clamp(1rem, 2vw, 1.2rem); font-weight: 300;
+      opacity: 0.9; margin-bottom: 0.5rem;
+    }
+    .hero-tagline {
+      font-size: 0.875rem; opacity: 0.68; font-style: italic; margin-bottom: 2.25rem;
+    }
+    .hero-actions {
+      display: flex; gap: 1rem; flex-wrap: wrap;
+    }
+    .hero-trust {
+      margin-top: 2.5rem; display: flex; gap: 1.25rem 2rem; flex-wrap: wrap;
+    }
+    .trust-item {
+      display: flex; align-items: center; gap: 0.5rem;
+      font-size: 0.78rem; opacity: 0.78;
+    }
+    .trust-dot {
+      width: 5px; height: 5px; background: var(--gold);
+      border-radius: 50%; flex-shrink: 0;
+    }
+
+    /* ========================
+       WHAT I DO
+    ======================== */
+    #about {
+      padding: 6rem 1.5rem; background: #fff; scroll-margin-top: 64px;
+    }
+    .about-inner {
+      max-width: 760px; margin: 0 auto; text-align: center;
+    }
+    .about-text {
+      font-size: 1.05rem; line-height: 1.9; color: #444; margin-bottom: 1.25rem;
+    }
+    .credentials {
+      display: flex; justify-content: center; flex-wrap: wrap;
+      gap: 0.85rem 2.25rem;
+      margin: 2.5rem 0; padding: 1.75rem 2rem;
+      background: var(--cream); border-radius: 8px;
+    }
+    .cred {
+      display: flex; align-items: center; gap: 0.55rem;
+      font-size: 0.84rem; font-weight: 500; color: var(--navy);
+    }
+    .cred-dot {
+      width: 6px; height: 6px; background: var(--gold);
+      border-radius: 50%; flex-shrink: 0;
+    }
+
+    /* ========================
+       SUBJECTS
+    ======================== */
+    #subjects { scroll-margin-top: 64px; }
+
+    .subjects-header {
+      padding: 5rem 1.5rem 3rem; text-align: center; background: var(--cream);
+    }
+    .subjects-subline {
+      color: var(--muted); font-size: 0.9rem; font-style: italic;
+      letter-spacing: 0.1em; margin-top: 0.5rem;
+    }
+
+    .subject-panel {
+      display: grid; grid-template-columns: 1fr 1fr; min-height: 460px;
+    }
+    .panel-img {
+      overflow: hidden; background: var(--cream2);
+    }
+    .panel-img img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .subject-panel:hover .panel-img img { transform: scale(1.04); }
+
+    .panel-text {
+      padding: clamp(2.5rem, 4vw, 4rem) clamp(2rem, 4vw, 4rem);
+      display: flex; flex-direction: column; justify-content: center;
+    }
+
+    /* layout-a: image left / text right on cream */
+    .layout-a .panel-img   { order: 1; }
+    .layout-a .panel-text  { order: 2; background: var(--cream); }
+
+    /* layout-b: text left on white / image right */
+    .layout-b .panel-img   { order: 2; }
+    .layout-b .panel-text  { order: 1; background: #fff; }
+
+    .subj-num  { font-size: 0.68rem; font-weight: 700; letter-spacing: 0.2em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.35rem; }
+    .subj-name { font-family: 'Playfair Display', serif; font-size: clamp(1.5rem, 2.5vw, 2.1rem); color: var(--navy); margin-bottom: 0.2rem; }
+    .subj-tag  { font-size: 0.82rem; color: var(--gold); font-style: italic; margin-bottom: 1.25rem; }
+    .subj-desc { font-size: 0.95rem; line-height: 1.85; color: #555; }
+    .subj-desc + .subj-desc { margin-top: 1rem; }
+
+    /* ========================
+       TESTIMONIALS
+    ======================== */
+    #testimonials {
+      padding: 6rem 1.5rem; background: var(--gold); scroll-margin-top: 64px;
+    }
+    .testi-inner { max-width: 1080px; margin: 0 auto; }
+    .testi-header { text-align: center; margin-bottom: 3rem; }
+    .testi-header .label  { color: rgba(255,255,255,0.6); }
+    .testi-header .h2     { color: #fff; }
+
+    .testi-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.5rem;
+    }
+    .t-card {
+      background: rgba(255,255,255,0.12);
+      border: 1px solid rgba(255,255,255,0.22);
+      border-radius: 8px; padding: 2rem 2.25rem; color: #fff;
+    }
+    .t-card.featured {
+      grid-column: 1 / -1;
+      background: rgba(255,255,255,0.18);
+    }
+    .t-mark {
+      font-family: 'Playfair Display', serif; font-size: 3.5rem; line-height: 1;
+      color: rgba(255,255,255,0.3); margin-bottom: 0.5rem; display: block;
+    }
+    .t-card p {
+      font-size: 0.95rem; line-height: 1.8; margin-bottom: 1.25rem; opacity: 0.92;
+    }
+    .t-card.featured p { font-size: 1.05rem; font-style: italic; }
+    .t-cite {
+      font-style: normal; font-size: 0.78rem; font-weight: 600;
+      opacity: 0.62; letter-spacing: 0.08em; text-transform: uppercase;
+    }
+
+    /* ========================
+       EXPERIENCE
+    ======================== */
+    #experience {
+      display: grid; grid-template-columns: 1fr 1fr; min-height: 600px;
+      scroll-margin-top: 64px;
+    }
+    .exp-img { overflow: hidden; background: var(--cream); }
+    .exp-img img {
+      width: 100%; height: 100%; object-fit: cover; object-position: center top;
+    }
+    .exp-content {
+      padding: clamp(2.5rem, 5vw, 5rem) clamp(2rem, 5vw, 4.5rem);
+      display: flex; flex-direction: column; justify-content: center; background: #fff;
+    }
+    .exp-name {
+      font-family: 'Playfair Display', serif; font-size: 2rem; color: var(--navy); margin-bottom: 0.2rem;
+    }
+    .exp-role { color: var(--gold); font-size: 0.9rem; font-weight: 500; margin-bottom: 2rem; }
+    .exp-text { font-size: 0.95rem; line-height: 1.85; color: #555; margin-bottom: 1.1rem; }
+    .schools-panel {
+      margin-top: 1.25rem; padding: 1.25rem 1.5rem;
+      background: var(--cream); border-left: 3px solid var(--gold);
+      border-radius: 0 4px 4px 0;
+    }
+    .schools-label {
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.15em; text-transform: uppercase;
+      color: var(--navy); margin-bottom: 0.5rem;
+    }
+    .schools-panel p { font-size: 0.83rem; color: var(--muted); line-height: 1.75; }
+
+    /* ========================
+       SCHEDULE & LOCATION
+    ======================== */
+    #schedule { scroll-margin-top: 64px; }
+
+    .sched-header {
+      padding: 5rem 1.5rem 4rem; text-align: center; background: var(--cream);
+    }
+
+    .sched-cards {
+      display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; margin-top: 2.5rem;
+    }
+    .sched-card {
+      background: #fff; border-radius: 8px; padding: 2rem 2.25rem; text-align: center;
+      min-width: 200px; flex: 1; max-width: 260px;
+      box-shadow: 0 2px 20px rgba(0,0,0,0.06);
+    }
+    .scard-time {
+      font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 600;
+      color: var(--gold); margin-bottom: 0.25rem;
+    }
+    .sched-card h3 {
+      font-family: 'Playfair Display', serif; color: var(--navy); font-size: 1rem; margin-bottom: 0.6rem;
+    }
+    .sched-card p { font-size: 0.85rem; color: var(--muted); line-height: 1.6; }
+    .sched-note  { margin-top: 2rem; font-size: 0.9rem; color: var(--muted); }
+
+    /* Location split */
+    .loc-split {
+      display: grid; grid-template-columns: 1fr 1fr; min-height: 480px;
+    }
+    .loc-img { overflow: hidden; }
+    .loc-img img { width: 100%; height: 100%; object-fit: cover; }
+    .loc-content {
+      padding: clamp(2.5rem, 5vw, 4.5rem) clamp(2rem, 5vw, 4rem);
+      background: var(--navy); color: #fff;
+      display: flex; flex-direction: column; justify-content: center;
+    }
+    .loc-content .label  { color: rgba(255,255,255,0.45); }
+    .loc-content .h2     { color: #fff; margin-bottom: 1.75rem; }
+
+    .loc-item {
+      display: flex; align-items: flex-start; gap: 0.75rem;
+      margin-bottom: 1.1rem; font-size: 0.93rem;
+    }
+    .loc-dot {
+      width: 7px; height: 7px; background: var(--gold);
+      border-radius: 50%; margin-top: 0.55rem; flex-shrink: 0;
+    }
+    .loc-item p { opacity: 0.82; line-height: 1.6; }
+
+    .loc-contact { margin-top: 2rem; display: flex; flex-direction: column; gap: 0.5rem; }
+    .loc-contact a {
+      color: var(--gold); text-decoration: none;
+      font-weight: 600; font-size: 0.95rem; transition: opacity 0.2s;
+    }
+    .loc-contact a:hover { opacity: 0.75; }
+
+    /* ========================
+       FOOTER
+    ======================== */
+    footer {
+      background: #0f1a2e; color: rgba(255,255,255,0.55);
+      padding: 3rem 2rem 2.5rem; text-align: center;
+    }
+    .footer-brand {
+      display: block; font-family: 'Playfair Display', serif;
+      font-size: 1.3rem; color: var(--gold); margin-bottom: 1.25rem;
+    }
+    .footer-links {
+      display: flex; justify-content: center; flex-wrap: wrap;
+      gap: 0.5rem 2rem; margin-bottom: 1.5rem;
+    }
+    .footer-links a {
+      color: rgba(255,255,255,0.5); text-decoration: none;
+      font-size: 0.85rem; transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-contact { margin-bottom: 1.5rem; font-size: 0.9rem; }
+    .footer-contact a {
+      color: rgba(255,255,255,0.65); text-decoration: none; transition: color 0.2s;
+    }
+    .footer-contact a:hover { color: var(--gold); }
+    .footer-copy { font-size: 0.75rem; opacity: 0.3; }
+
+    /* ========================
+       RESPONSIVE — TABLET / MOBILE
+    ======================== */
+    @media (max-width: 960px) {
+      .nav-links, .nav-contact { display: none; }
+      .hamburger { display: flex; }
+
+      .subject-panel { grid-template-columns: 1fr; min-height: auto; }
+      .subject-panel .panel-img  { height: 280px; order: 1 !important; }
+      .subject-panel .panel-text { order: 2 !important; padding: 2.5rem 1.75rem; }
+
+      #experience { grid-template-columns: 1fr; }
+      .exp-img { height: 360px; }
+      .exp-content { padding: 3rem 2rem; }
+
+      .loc-split { grid-template-columns: 1fr; }
+      .loc-img { height: 300px; }
+      .loc-content { padding: 3rem 2rem; }
+    }
+
+    @media (max-width: 600px) {
+      .site-nav { padding: 0 1.25rem; }
+
+      .hero { max-height: 700px; }
+      .hero-content { padding: 2rem 1.25rem 3.5rem; }
+      .hero-actions { flex-direction: column; }
+      .hero-actions .btn-gold,
+      .hero-actions .btn-ghost-white { width: 100%; }
+      .hero-trust { gap: 0.75rem 1.5rem; }
+
+      #about { padding: 4rem 1.25rem; }
+      .credentials { gap: 0.75rem; padding: 1.5rem 1.25rem; }
+
+      .subjects-header { padding: 3.5rem 1.25rem 2rem; }
+      .subject-panel .panel-img  { height: 240px; }
+      .subject-panel .panel-text { padding: 2rem 1.25rem; }
+
+      #testimonials { padding: 4rem 1.25rem; }
+      .testi-grid { grid-template-columns: 1fr; }
+      .t-card.featured { grid-column: 1; }
+
+      .exp-img { height: 280px; }
+
+      .sched-header { padding: 4rem 1.25rem 3rem; }
+      .sched-cards { flex-direction: column; align-items: center; }
+      .sched-card { max-width: 100%; width: 100%; }
+
+      footer { padding: 3rem 1.25rem 2rem; }
+      .footer-links { gap: 0.5rem 1.25rem; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- ========== NAVIGATION ========== -->
+  <header class="site-nav" id="siteNav">
+    <a href="#" class="nav-brand">Numbers &amp; Words</a>
+
+    <ul class="nav-links">
+      <li><a href="#about">What I do</a></li>
+      <li><a href="#subjects">Subjects</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#schedule">Schedule &amp; Location</a></li>
+    </ul>
+
+    <div class="nav-contact">
+      <a href="mailto:nigel@numbersandwords.co.uk">nigel@numbersandwords.co.uk</a>
+      <a href="tel:07968204591" class="nav-phone">07968204591</a>
+    </div>
+
+    <button class="hamburger" id="hamburger" aria-label="Open navigation" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+    <a href="#about"        class="drawer-link">What I do</a>
+    <a href="#subjects"     class="drawer-link">Subjects</a>
+    <a href="#testimonials" class="drawer-link">Testimonials</a>
+    <a href="#experience"   class="drawer-link">Experience</a>
+    <a href="#schedule"     class="drawer-link">Schedule &amp; Location</a>
+    <div class="drawer-contact">
+      <a href="mailto:nigel@numbersandwords.co.uk">nigel@numbersandwords.co.uk</a>
+      <a href="tel:07968204591">07968204591</a>
+    </div>
+  </div>
+
+
+  <!-- ========== HERO ========== -->
+  <section class="hero">
+    <img
+      class="hero-img"
+      src="images/750312_d4f2f9c80e6d43d79bb296d203e1320a~mv2_d_4608_3072_s_4_2.avif"
+      alt="Nigel Singh tutoring outdoors in the garden"
+      loading="eager"
+    >
+    <div class="hero-overlay" aria-hidden="true"></div>
+
+    <div class="hero-content">
+      <span class="hero-eyebrow">North West London</span>
+      <h1 class="hero-title">Numbers &amp; Words<br>Private Tuition</h1>
+      <p class="hero-subtitle">11+ &amp; 13+ English and Maths</p>
+      <p class="hero-tagline">Super Tutor &middot; ISEB Pretest &middot; Summer Workshops</p>
+
+      <div class="hero-actions">
+        <a href="tel:07968204591"  class="btn-gold">Call to book</a>
+        <a href="#subjects"        class="btn-ghost-white">Our subjects</a>
+      </div>
+
+      <div class="hero-trust">
+        <span class="trust-item"><span class="trust-dot"></span>Oxford &amp; Bristol educated</span>
+        <span class="trust-item"><span class="trust-dot"></span>Enhanced DBS checked</span>
+        <span class="trust-item"><span class="trust-dot"></span>All testimonials verifiable</span>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== WHAT I DO ========== -->
+  <section id="about">
+    <div class="about-inner">
+      <span class="label">What I do</span>
+      <h2 class="h2">Maths &amp; English at 11+ &amp; 13+</h2>
+
+      <p class="about-text">
+        I help children to flourish in <span class="accent">English and Maths</span>. As a teacher,
+        writer, and former television producer, my whole approach is to bring real enthusiasm to a
+        child's test prep. I creatively respond to their interests, actively incorporating them into
+        questions. With a sense of humour, I nurture a collaborative relationship. This helps children
+        remember methods and have fun while doing it.
+      </p>
+      <p class="about-text">
+        Call Nigel to schedule <span class="accent">one to one classes</span>.
+      </p>
+
+      <div class="credentials">
+        <span class="cred"><span class="cred-dot"></span>Oxford &amp; Bristol educated</span>
+        <span class="cred"><span class="cred-dot"></span>Enhanced DBS checked</span>
+        <span class="cred"><span class="cred-dot"></span>Former London prep school teacher</span>
+        <span class="cred"><span class="cred-dot"></span>Creative Writing PhD (Royal Holloway)</span>
+        <span class="cred"><span class="cred-dot"></span>All testimonials verifiable</span>
+      </div>
+
+      <a href="tel:07968204591" class="btn-navy">Call 07968204591</a>
+    </div>
+  </section>
+
+
+  <!-- ========== SUBJECTS ========== -->
+  <section id="subjects">
+    <div class="subjects-header">
+      <span class="label">What we cover</span>
+      <h2 class="h2">Subjects</h2>
+      <p class="subjects-subline">numbers &middot; words &middot; expression</p>
+    </div>
+
+    <!-- 01 Mathematics -->
+    <div class="subject-panel layout-a">
+      <div class="panel-img">
+        <img
+          src="images/750312_13828437d5c3496886d380a5acf0f93a~mv2_d_4608_3072_s_4_2.avif"
+          alt="Mathematics — fractions and number work"
+          loading="lazy"
+        >
+      </div>
+      <div class="panel-text">
+        <span class="subj-num">01</span>
+        <h3 class="subj-name">Mathematics</h3>
+        <span class="subj-tag">numbers</span>
+        <p class="subj-desc">
+          Kids can conquer <span class="accent">11+</span> and <span class="accent">13+</span>
+          mathematics with my one to one tutoring. Fun and friendly, I have a range of bespoke
+          materials and will enthuse your child so they look forward to their test prep.
+        </p>
+        <p class="subj-desc">
+          Fractions, percentages, and complicated word problems are broken down into manageable steps
+          so every concept clicks — and stays clicked.
+        </p>
+      </div>
+    </div>
+
+    <!-- 02 English -->
+    <div class="subject-panel layout-b">
+      <div class="panel-img">
+        <img
+          src="images/750312_1c49e4121991454abdde1e5b8fb641d0~mv2.avif"
+          alt="English — child writing"
+          loading="lazy"
+        >
+      </div>
+      <div class="panel-text">
+        <span class="subj-num">02</span>
+        <h3 class="subj-name">English</h3>
+        <span class="subj-tag">words</span>
+        <p class="subj-desc">
+          Children learn to tackle comprehension with confidence: how to find the exact spot in the
+          text for answers and explain the higher-level evidence that the top schools are looking for.
+          My grammar teaching keeps jargon to a minimum and taps into a child's instinctive
+          understanding from speaking English fluently.
+        </p>
+        <p class="subj-desc">
+          Writing is a highlight of a <em>Numbers and Words</em> class: as a
+          <span class="accent">Creative Writing PhD</span> and former journalist, I nurture children's
+          innate storytelling skills, guiding them on higher-level connectives, openers, and punctuation.
+        </p>
+      </div>
+    </div>
+
+    <!-- 03 Reasoning -->
+    <div class="subject-panel layout-a">
+      <div class="panel-img">
+        <img
+          src="images/750312_3ade4bfbc9c74e44be1c6a725a9288c3~mv2.avif"
+          alt="Verbal and non-verbal reasoning"
+          loading="lazy"
+        >
+      </div>
+      <div class="panel-text">
+        <span class="subj-num">03</span>
+        <h3 class="subj-name">Reasoning</h3>
+        <span class="subj-tag">numbers and words</span>
+        <p class="subj-desc">
+          Lots of children need a bit of guidance on how to tackle verbal and non-verbal reasoning
+          tests. At Numbers and Words I break down the different types of questions — with words,
+          numbers and shapes — and the methods for success.
+        </p>
+        <p class="subj-desc">
+          By learning how to narrow down multi-choice options, children gain crucial test experience
+          and confidence. I draw on years of experience and have lots of bespoke material to aid this.
+        </p>
+      </div>
+    </div>
+
+    <!-- 04 Drama -->
+    <div class="subject-panel layout-b">
+      <div class="panel-img">
+        <img
+          src="images/750312_d14ebce31ca743fab70efa694ccae73e~mv2.avif"
+          alt="Drama workshop — children expressing themselves"
+          loading="lazy"
+        >
+      </div>
+      <div class="panel-text">
+        <span class="subj-num">04</span>
+        <h3 class="subj-name">Drama</h3>
+        <span class="subj-tag">expression</span>
+        <p class="subj-desc">
+          On our three-hour <span class="accent">11+ summer workshops</span>, children let their
+          creativity loose in a drama class led by professional director Charlotte Westenra. This
+          takes place after Maths and English study — and when sunny, in our magical garden.
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== TESTIMONIALS ========== -->
+  <!--
+    TODO: Add full testimonials from blank-page-2 (site page was JS-obfuscated —
+    send a screenshot of that page and these will be filled in).
+  -->
+  <section id="testimonials">
+    <div class="testi-inner">
+      <div class="testi-header">
+        <span class="label">What students &amp; parents say</span>
+        <h2 class="h2">Testimonials</h2>
+      </div>
+
+      <div class="testi-grid">
+
+        <div class="t-card featured">
+          <span class="t-mark">&ldquo;</span>
+          <p>
+            Thank you for all your help. I also want to point out much progress I made with you —
+            when I had my first lesson with you, I could barely do comprehension well. I am very happy
+            that you helped me improve my creative writing. You pushed me on my maths but not in a
+            bad way. Thank you for all your time, effort and consistency.
+          </p>
+          <cite class="t-cite">Student, North West London</cite>
+        </div>
+
+        <div class="t-card">
+          <span class="t-mark">&ldquo;</span>
+          <p>I passed the QE test!!!! Thanks so much for helping me.</p>
+          <cite class="t-cite">Anthony &mdash; 11+ student, Hampstead NW3</cite>
+        </div>
+
+        <div class="t-card">
+          <span class="t-mark">&ldquo;</span>
+          <p>Zac was positively beaming after his lesson with Nigel. His confidence has grown enormously and he is genuinely enjoying his studies for the first time.</p>
+          <cite class="t-cite">Parent, NW London</cite>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== EXPERIENCE ========== -->
+  <section id="experience">
+    <div class="exp-img">
+      <img
+        src="images/434ae2bb64be4e25928b05b91ad818fc.avif"
+        alt="Nigel Singh — tutor"
+        loading="lazy"
+      >
+    </div>
+    <div class="exp-content">
+      <span class="label">About Nigel</span>
+      <h2 class="exp-name">Nigel Singh</h2>
+      <p class="exp-role">Maths &amp; English Tutor &middot; North West London</p>
+
+      <p class="exp-text">
+        I taught Year 5 and 6 English and Mathematics at a top London prep school — St Philip's —
+        getting the best out of children of all abilities. I inspire children to improve their grammar
+        and comprehension skills, master concepts in maths and write inventively.
+      </p>
+      <p class="exp-text">
+        In 2019, <span class="accent">six out of twenty</span> of my Year 6 students got into City of
+        London Boys following my teaching and guidance. School tests can stress children, so I keep
+        it fun but focused.
+      </p>
+      <p class="exp-text">
+        Creative writing is a big part of unlocking test potential. I am completing my first novel on
+        a PhD in Creative Writing at Royal Holloway, University of London.
+      </p>
+
+      <div class="schools-panel">
+        <p class="schools-label">Schools prepared for</p>
+        <p>Highgate &middot; UCS Hampstead &middot; QE Boys &middot; Henrietta Barnett &middot;
+          Merchant Taylors' &middot; North London Consortium &middot; Eton &middot; Harrow &middot;
+          Westminster &middot; KCS Wimbledon</p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== SCHEDULE & LOCATION ========== -->
+  <section id="schedule">
+    <div class="sched-header">
+      <span class="label">Availability</span>
+      <h2 class="h2">Schedule &amp; Location</h2>
+
+      <div class="sched-cards">
+        <div class="sched-card">
+          <h3>Weekdays</h3>
+          <div class="scard-time">4–7:30pm</div>
+          <p>One-to-one sessions Monday to Friday</p>
+        </div>
+        <div class="sched-card">
+          <h3>Weekends</h3>
+          <div class="scard-time">Flexible</div>
+          <p>Some Saturday and Sunday slots available</p>
+        </div>
+        <div class="sched-card">
+          <h3>Summer Workshops</h3>
+          <div class="scard-time">11+</div>
+          <p>Intensive 3-hour sessions with drama and creative writing</p>
+        </div>
+      </div>
+
+      <p class="sched-note">Call or email to discuss time slots and rates.</p>
+    </div>
+
+    <div class="loc-split">
+      <div class="loc-img">
+        <img
+          src="images/750312_9cc8b5e608e149f28cee944f13494373~mv2_d_4608_3072_s_4_2.avif"
+          alt="Nigel Singh at his desk"
+          loading="lazy"
+        >
+      </div>
+      <div class="loc-content">
+        <span class="label">Where to find us</span>
+        <h2 class="h2">Numbers &amp; Words</h2>
+
+        <div class="loc-item">
+          <span class="loc-dot"></span>
+          <p>Granville Road, London NW2<br>
+            <small style="opacity:0.6">Five minutes from West Hampstead</small>
+          </p>
+        </div>
+        <div class="loc-item">
+          <span class="loc-dot"></span>
+          <p>Calm, focused one-to-one environment</p>
+        </div>
+        <div class="loc-item">
+          <span class="loc-dot"></span>
+          <p>Serving Hampstead, West Hampstead, Golders Green, Finchley
+             and surrounding NW London areas</p>
+        </div>
+
+        <div class="loc-contact">
+          <a href="mailto:nigel@numbersandwords.co.uk">nigel@numbersandwords.co.uk</a>
+          <a href="tel:07968204591">07968204591</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <span class="footer-brand">Numbers &amp; Words</span>
+
+    <div class="footer-links">
+      <a href="#about">What I do</a>
+      <a href="#subjects">Subjects</a>
+      <a href="#testimonials">Testimonials</a>
+      <a href="#experience">Experience</a>
+      <a href="#schedule">Schedule &amp; Location</a>
+    </div>
+
+    <p class="footer-contact">
+      <a href="mailto:nigel@numbersandwords.co.uk">nigel@numbersandwords.co.uk</a>
+      &nbsp;&middot;&nbsp;
+      <a href="tel:07968204591">07968204591</a>
+    </p>
+
+    <p class="footer-copy">
+      &copy; Numbers &amp; Words &mdash; Private tuition in North West London
+    </p>
+  </footer>
+
+
+  <script>
+    // Sticky nav shadow on scroll
+    const nav = document.getElementById('siteNav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+
+    // Hamburger toggle
+    const hamburger    = document.getElementById('hamburger');
+    const mobileDrawer = document.getElementById('mobileDrawer');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = hamburger.classList.toggle('open');
+      mobileDrawer.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', String(isOpen));
+      mobileDrawer.setAttribute('aria-hidden',  String(!isOpen));
+    });
+
+    // Close drawer on link tap or outside click
+    document.querySelectorAll('.drawer-link').forEach(link => {
+      link.addEventListener('click', closeDrawer);
+    });
+    document.addEventListener('click', e => {
+      if (!nav.contains(e.target) && !mobileDrawer.contains(e.target)) closeDrawer();
+    });
+
+    function closeDrawer() {
+      hamburger.classList.remove('open');
+      mobileDrawer.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      mobileDrawer.setAttribute('aria-hidden',  'true');
+    }
+  </script>
+
+</body>
+</html>
